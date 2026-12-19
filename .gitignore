@@ -1,0 +1,20 @@
+# Build artifacts & compiled binaries
+build/
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+alcatraz
+
+# Runtime data files (keep the empty data/ folder via .gitkeep)
+data/*.txt
+data/*.csv
+!data/.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
